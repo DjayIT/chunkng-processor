@@ -1,10 +1,3 @@
-'''
-Script:  Scripting Assignment 4
-Author:  DJ McAmis
-Date:    September 2024
-Version: 0.99
-Purpose: Processes large files in chunks of 65,535 bytes. Uses regex in python to search for emails and URLs.
-'''
 
 ''' IMPORT STANDARD LIBRARIES '''
 import re
