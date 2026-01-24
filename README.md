@@ -21,7 +21,7 @@ How to Run
 
 1. Clone the repository:
    ```
-   git clone https://github.com/yourusername/chunkng-processor.git
+   git clone https://github.com/DjayIT/chunkng-processor.git
    ```
 2. Navigate into the cloned directory:
    ```
